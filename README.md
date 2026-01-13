@@ -1,7 +1,6 @@
 ## Hi there 👋
 
 # 💫 About Me:
-# 💫 About Me:
 🎓 Final-year B.Tech student with a strong focus on Data Analytics, Machine Learning, and applied problem-solving<br><br>📊 Experienced in working with structured datasets, performing data cleaning, exploratory data analysis (EDA), feature engineering, and visualization<br><br>🤖 Hands-on experience building machine learning models for real-world use cases such as:<br><br>Stock Price Prediction<br><br>Customer Satisfaction Prediction<br><br>Data-driven trend and pattern analysis<br><br>🧠 Solid understanding of supervised learning algorithms, model evaluation techniques, and performance metrics (Accuracy, Precision, Recall, F1-score, RMSE)<br><br>🐍 Proficient in Python and data science libraries including:<br><br>NumPy, Pandas<br><br>Matplotlib, Seaborn<br><br>Scikit-learn<br><br>📈 Strong interest in financial analytics, trading, and long-term investing, with a data-first approach to decision making<br><br>🛠️ Comfortable with end-to-end project workflows:<br><br>Data collection and preprocessing<br><br>Model training and testing<br><br>Result interpretation and visualization<br><br>🚀 Actively preparing for high-impact analytics roles and continuously improving technical depth through projects and self-learning<br><br>🎯 Long-term goals include advanced management education, leadership roles, and building scalable, data-driven products<br><br>This GitH<br>
 
 
